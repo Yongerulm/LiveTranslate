@@ -6,6 +6,163 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		25B7BE8EEB224CAEA0AA60F8 /* PipelinePreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = C13AB4889F0E41FE8CD1388B /* PipelinePreset.swift */; };
+		2959392AC3CC43C2836EC7FD /* IFlytekBackendSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B783EE558654AC3884F3F96 /* IFlytekBackendSettings.swift */; };
+		2A3B4C5D6E7F8901A2B3C4D5 /* GlossaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F8E7D6C5B4A39281706F5E4 /* GlossaryView.swift */; };
+		F4A3B72C19D845E1A7B0123E /* UserEnabledProvidersStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E1D4F62A93B475DBE07F234 /* UserEnabledProvidersStore.swift */; };
+		A1B7C3D4E5F6789012345678 /* SentenceSplitter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2D8E4C5A6B7898012345678 /* SentenceSplitter.swift */; };
+		E9A1B2C3D4E5F60100000091 /* LatencyTracer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0B1C2D3E4F5060100000091 /* LatencyTracer.swift */; };
+		E9A1B2C3D4E5F60100000092 /* MainThreadStallDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0B1C2D3E4F5060100000092 /* MainThreadStallDetector.swift */; };
+		2B0E96022FBB2EC50049ACC2 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B0E96002FBB2EC50049ACC2 /* OnboardingView.swift */; };
+		2B0E96032FBB2EC50049ACC2 /* ProviderSetupGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B0E96012FBB2EC50049ACC2 /* ProviderSetupGuide.swift */; };
+		2B0E96042FBB2EC50049ACC2 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B0E96002FBB2EC50049ACC2 /* OnboardingView.swift */; };
+		2B0E96052FBB2EC50049ACC2 /* ProviderSetupGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B0E96012FBB2EC50049ACC2 /* ProviderSetupGuide.swift */; };
+		2B0E96062FBB2EC50049ACC2 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B0E96002FBB2EC50049ACC2 /* OnboardingView.swift */; };
+		2B0E96072FBB2EC50049ACC2 /* ProviderSetupGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B0E96012FBB2EC50049ACC2 /* ProviderSetupGuide.swift */; };
+		2B1A9AB02F9E448B00B49300 /* APIKeySetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AA52F9E448B00B49300 /* APIKeySetupView.swift */; };
+		2B1A9AB12F9E448B00B49300 /* TranslationViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AA32F9E448B00B49300 /* TranslationViewModel.swift */; };
+		2B1A9AB22F9E448B00B49300 /* TranscriptCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AA72F9E448B00B49300 /* TranscriptCardView.swift */; };
+		2B1A9AB32F9E448B00B49300 /* LiveTranslatorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AAD2F9E448B00B49300 /* LiveTranslatorApp.swift */; };
+		2B1A9AB42F9E448B00B49300 /* AppError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9A992F9E448B00B49300 /* AppError.swift */; };
+		2B1A9AB52F9E448B00B49300 /* HoldToTalkButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AA62F9E448B00B49300 /* HoldToTalkButton.swift */; };
+		2B1A9AB62F9E448B00B49300 /* AudioFormatConverter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9A9D2F9E448B00B49300 /* AudioFormatConverter.swift */; };
+		2B1A9AB72F9E448B00B49300 /* TranscriptModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9A9A2F9E448B00B49300 /* TranscriptModel.swift */; };
+		2B1A9AB82F9E448B00B49300 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AA02F9E448B00B49300 /* Constants.swift */; };
+		2B1A9AB92F9E448B00B49300 /* OpenAIRealtimeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9A9E2F9E448B00B49300 /* OpenAIRealtimeService.swift */; };
+		2B1A9ABA2F9E448B00B49300 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AAB2F9E448B00B49300 /* ContentView.swift */; };
+		2B1A9ABB2F9E448B00B49300 /* TranslationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AA82F9E448B00B49300 /* TranslationView.swift */; };
+		2B1A9ABC2F9E448B00B49300 /* AudioCaptureService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9A9C2F9E448B00B49300 /* AudioCaptureService.swift */; };
+		2B1A9ABD2F9E448B00B49300 /* WaveformView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AA92F9E448B00B49300 /* WaveformView.swift */; };
+		2B1A9ABE2F9E448B00B49300 /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AA12F9E448B00B49300 /* KeychainHelper.swift */; };
+		2B1A9ABF2F9E448B00B49300 /* NetworkMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9A9B2F9E448C00B49300 /* NetworkMonitor.swift */; };
+		2B1A9AC02F9E448B00B49300 /* APIKeySetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AA52F9E448B00B49300 /* APIKeySetupView.swift */; };
+		2B1A9AC12F9E448B00B49300 /* TranslationViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AA32F9E448B00B49300 /* TranslationViewModel.swift */; };
+		2B1A9AC22F9E448B00B49300 /* TranscriptCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AA72F9E448B00B49300 /* TranscriptCardView.swift */; };
+		2B1A9AC32F9E448B00B49300 /* LiveTranslatorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AAD2F9E448B00B49300 /* LiveTranslatorApp.swift */; };
+		2B1A9AC42F9E448B00B49300 /* AppError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9A992F9E448B00B49300 /* AppError.swift */; };
+		2B1A9AC52F9E448B00B49300 /* HoldToTalkButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AA62F9E448B00B49300 /* HoldToTalkButton.swift */; };
+		2B1A9AC62F9E448B00B49300 /* AudioFormatConverter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9A9D2F9E448B00B49300 /* AudioFormatConverter.swift */; };
+		2B1A9AC72F9E448B00B49300 /* TranscriptModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9A9A2F9E448B00B49300 /* TranscriptModel.swift */; };
+		2B1A9AC82F9E448B00B49300 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AA02F9E448B00B49300 /* Constants.swift */; };
+		2B1A9AC92F9E448B00B49300 /* OpenAIRealtimeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9A9E2F9E448B00B49300 /* OpenAIRealtimeService.swift */; };
+		2B1A9ACA2F9E448B00B49300 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AAB2F9E448B00B49300 /* ContentView.swift */; };
+		2B1A9ACB2F9E448B00B49300 /* TranslationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AA82F9E448B00B49300 /* TranslationView.swift */; };
+		2B1A9ACC2F9E448B00B49300 /* AudioCaptureService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9A9C2F9E448B00B49300 /* AudioCaptureService.swift */; };
+		2B1A9ACD2F9E448B00B49300 /* WaveformView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AA92F9E448B00B49300 /* WaveformView.swift */; };
+		2B1A9ACE2F9E448B00B49300 /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AA12F9E448B00B49300 /* KeychainHelper.swift */; };
+		2B1A9ACF2F9E448B00B49300 /* APIKeySetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AA52F9E448B00B49300 /* APIKeySetupView.swift */; };
+		2B1A9AD02F9E448B00B49300 /* TranslationViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AA32F9E448B00B49300 /* TranslationViewModel.swift */; };
+		2B1A9AD12F9E448B00B49300 /* TranscriptCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AA72F9E448B00B49300 /* TranscriptCardView.swift */; };
+		2B1A9AD22F9E448B00B49300 /* LiveTranslatorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AAD2F9E448B00B49300 /* LiveTranslatorApp.swift */; };
+		2B1A9AD32F9E448B00B49300 /* AppError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9A992F9E448B00B49300 /* AppError.swift */; };
+		2B1A9AD42F9E448B00B49300 /* HoldToTalkButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AA62F9E448B00B49300 /* HoldToTalkButton.swift */; };
+		2B1A9AD52F9E448B00B49300 /* AudioFormatConverter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9A9D2F9E448B00B49300 /* AudioFormatConverter.swift */; };
+		2B1A9AD62F9E448B00B49300 /* TranscriptModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9A9A2F9E448B00B49300 /* TranscriptModel.swift */; };
+		2B1A9AD72F9E448B00B49300 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AA02F9E448B00B49300 /* Constants.swift */; };
+		2B1A9AD82F9E448B00B49300 /* OpenAIRealtimeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9A9E2F9E448B00B49300 /* OpenAIRealtimeService.swift */; };
+		2B1A9AD92F9E448B00B49300 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AAB2F9E448B00B49300 /* ContentView.swift */; };
+		2B1A9ADA2F9E448B00B49300 /* TranslationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AA82F9E448B00B49300 /* TranslationView.swift */; };
+		2B1A9ADB2F9E448B00B49300 /* AudioCaptureService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9A9C2F9E448B00B49300 /* AudioCaptureService.swift */; };
+		2B1A9ADC2F9E448B00B49300 /* WaveformView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AA92F9E448B00B49300 /* WaveformView.swift */; };
+		2B1A9ADD2F9E448B00B49300 /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AA12F9E448B00B49300 /* KeychainHelper.swift */; };
+		2B1A9ADE2F9E448B00B49300 /* NetworkMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9A9B2F9E448C00B49300 /* NetworkMonitor.swift */; };
+		2B1A9ADF2F9E448B00B49300 /* NetworkMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9A9B2F9E448C00B49300 /* NetworkMonitor.swift */; };
+		2B1A9AE02F9E448B00B49300 /* AppRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AE32F9E448B00B49300 /* AppRootView.swift */; };
+		2B1A9AE12F9E448B00B49300 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AE42F9E448B00B49300 /* SettingsView.swift */; };
+		2B1A9AE52F9E448B00B49300 /* AppRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AE32F9E448B00B49300 /* AppRootView.swift */; };
+		2B1A9AE62F9E448B00B49300 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AE42F9E448B00B49300 /* SettingsView.swift */; };
+		2B1A9AE72F9E448B00B49300 /* AppRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AE32F9E448B00B49300 /* AppRootView.swift */; };
+		2B1A9AE82F9E448B00B49300 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AE42F9E448B00B49300 /* SettingsView.swift */; };
+		2B1A9AE92F9E448B00B49300 /* LiveStatusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AEC2F9E448B00B49300 /* LiveStatusView.swift */; };
+		2B1A9AEA2F9E448B00B49300 /* LiveStatusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AEC2F9E448B00B49300 /* LiveStatusView.swift */; };
+		2B1A9AEB2F9E448B00B49300 /* LiveStatusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AEC2F9E448B00B49300 /* LiveStatusView.swift */; };
+		2B1A9AED2F9E448B00B49300 /* ConversationSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AF62F9E448B00B49300 /* ConversationSession.swift */; };
+		2B1A9AEE2F9E448B00B49300 /* TranscriptStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AF72F9E448B00B49300 /* TranscriptStore.swift */; };
+		2B1A9AEF2F9E448B00B49300 /* SessionHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AF82F9E448B00B49300 /* SessionHistoryView.swift */; };
+		2B1A9AF02F9E448B00B49300 /* ConversationSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AF62F9E448B00B49300 /* ConversationSession.swift */; };
+		2B1A9AF12F9E448B00B49300 /* TranscriptStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AF72F9E448B00B49300 /* TranscriptStore.swift */; };
+		2B1A9AF22F9E448B00B49300 /* SessionHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AF82F9E448B00B49300 /* SessionHistoryView.swift */; };
+		2B1A9AF32F9E448B00B49300 /* ConversationSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AF62F9E448B00B49300 /* ConversationSession.swift */; };
+		2B1A9AF42F9E448B00B49300 /* TranscriptStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AF72F9E448B00B49300 /* TranscriptStore.swift */; };
+		2B1A9AF52F9E448B00B49300 /* SessionHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AF82F9E448B00B49300 /* SessionHistoryView.swift */; };
+		2B1A9AF92F9E448B00B49300 /* MeetingSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AFF2F9E448B00B49300 /* MeetingSummary.swift */; };
+		2B1A9AFA2F9E448B00B49300 /* MeetingSummaryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9B002F9E448B00B49300 /* MeetingSummaryService.swift */; };
+		2B1A9AFB2F9E448B00B49300 /* MeetingSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AFF2F9E448B00B49300 /* MeetingSummary.swift */; };
+		2B1A9AFC2F9E448B00B49300 /* MeetingSummaryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9B002F9E448B00B49300 /* MeetingSummaryService.swift */; };
+		2B1A9AFD2F9E448B00B49300 /* MeetingSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9AFF2F9E448B00B49300 /* MeetingSummary.swift */; };
+		2B1A9AFE2F9E448B00B49300 /* MeetingSummaryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9B002F9E448B00B49300 /* MeetingSummaryService.swift */; };
+		2B1A9B032F9E448B00B49300 /* UsageRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9B012F9E448B00B49300 /* UsageRecord.swift */; };
+		2B1A9B042F9E448B00B49300 /* UsageStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9B022F9E448B00B49300 /* UsageStore.swift */; };
+		2B1A9B052F9E448B00B49300 /* UsageRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9B012F9E448B00B49300 /* UsageRecord.swift */; };
+		2B1A9B062F9E448B00B49300 /* UsageStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9B022F9E448B00B49300 /* UsageStore.swift */; };
+		2B1A9B072F9E448B00B49300 /* UsageRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9B012F9E448B00B49300 /* UsageRecord.swift */; };
+		2B1A9B082F9E448B00B49300 /* UsageStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9B022F9E448B00B49300 /* UsageStore.swift */; };
+		2B1A9B0A2F9E448B00B49300 /* SpeechOutputService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9B092F9E448B00B49300 /* SpeechOutputService.swift */; };
+		2B1A9B0B2F9E448B00B49300 /* SpeechOutputService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9B092F9E448B00B49300 /* SpeechOutputService.swift */; };
+		2B1A9B0C2F9E448B00B49300 /* SpeechOutputService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9B092F9E448B00B49300 /* SpeechOutputService.swift */; };
+		2B1A9B0E2F9E448B00B49300 /* TranslationLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9B0D2F9E448B00B49300 /* TranslationLanguage.swift */; };
+		2B1A9B0F2F9E448B00B49300 /* TranslationLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9B0D2F9E448B00B49300 /* TranslationLanguage.swift */; };
+		2B1A9B102F9E448B00B49300 /* TranslationLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9B0D2F9E448B00B49300 /* TranslationLanguage.swift */; };
+		2B1A9B112F9E448B00B49300 /* Livetranslator/Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2B1A9B142F9E448B00B49300 /* Livetranslator/Assets.xcassets */; };
+		2B1A9BC72FB9CADE00B49300 /* ProviderRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9BC42FB9CADE00B49300 /* ProviderRegistry.swift */; };
+		2B1A9BC82FB9CADE00B49300 /* SessionLifecycleCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9BC52FB9CADE00B49300 /* SessionLifecycleCoordinator.swift */; };
+		2B1A9BC92FB9CADE00B49300 /* TranscriptIngest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9BC62FB9CADE00B49300 /* TranscriptIngest.swift */; };
+		2B1A9BCA2FB9CADE00B49300 /* ProviderRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9BC42FB9CADE00B49300 /* ProviderRegistry.swift */; };
+		2B1A9BCB2FB9CADE00B49300 /* SessionLifecycleCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9BC52FB9CADE00B49300 /* SessionLifecycleCoordinator.swift */; };
+		2B1A9BCC2FB9CADE00B49300 /* TranscriptIngest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9BC62FB9CADE00B49300 /* TranscriptIngest.swift */; };
+		2B1A9BCD2FB9CADE00B49300 /* ProviderRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9BC42FB9CADE00B49300 /* ProviderRegistry.swift */; };
+		2B1A9BCE2FB9CADE00B49300 /* SessionLifecycleCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9BC52FB9CADE00B49300 /* SessionLifecycleCoordinator.swift */; };
+		2B1A9BCF2FB9CADE00B49300 /* TranscriptIngest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9BC62FB9CADE00B49300 /* TranscriptIngest.swift */; };
+		2B1A9BD12FB9CB1F00B49300 /* ActiveProviderViewState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9BD02FB9CB1F00B49300 /* ActiveProviderViewState.swift */; };
+		2B1A9BD22FB9CB1F00B49300 /* ActiveProviderViewState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9BD02FB9CB1F00B49300 /* ActiveProviderViewState.swift */; };
+		2B1A9BD32FB9CB1F00B49300 /* ActiveProviderViewState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9BD02FB9CB1F00B49300 /* ActiveProviderViewState.swift */; };
+		2B1A9BD52FB9DBE600B49300 /* LanguageDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9BD42FB9DBE500B49300 /* LanguageDetector.swift */; };
+		2B1A9BD62FB9DBE600B49300 /* LanguageDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9BD42FB9DBE500B49300 /* LanguageDetector.swift */; };
+		2B1A9BD72FB9DBE600B49300 /* LanguageDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A9BD42FB9DBE500B49300 /* LanguageDetector.swift */; };
+		2B4D4BE22FC3CA1E0088E1EC /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 2B4D4BDF2FC3CA1E0088E1EC /* PrivacyInfo.xcprivacy */; };
+		2B5699502FC7BEB000C000DC /* LiveTranslator Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 2B5699232FC7BF0E00C000DC /* LiveTranslator Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		2B5699512FC7C23300C000DC /* WatchStateSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B5699502FC7C23300C000DC /* WatchStateSnapshot.swift */; };
+		2B5699522FC7C23300C000DC /* WatchStateSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B5699502FC7C23300C000DC /* WatchStateSnapshot.swift */; };
+		2B5699542FC7C31C00C000DC /* WatchSyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B5699532FC7C31C00C000DC /* WatchSyncService.swift */; };
+		2BC97A0123060000C0F70000 /* OpenAITranscribeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC97A0023060000C0F70000 /* OpenAITranscribeService.swift */; };
+		2BC97A0223060000C0F70000 /* OpenAITranscribeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC97A0023060000C0F70000 /* OpenAITranscribeService.swift */; };
+		2BC97A0323060000C0F70000 /* OpenAITranscribeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC97A0023060000C0F70000 /* OpenAITranscribeService.swift */; };
+		2BC97B0123060000C0F70000 /* QwenRealtimeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC97B0023060000C0F70000 /* QwenRealtimeService.swift */; };
+		2BC97B0223060000C0F70000 /* QwenRealtimeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC97B0023060000C0F70000 /* QwenRealtimeService.swift */; };
+		2BC97B0323060000C0F70000 /* QwenRealtimeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC97B0023060000C0F70000 /* QwenRealtimeService.swift */; };
+		2BC97C0123060000C0F70000 /* ProviderTag.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC97C0023060000C0F70000 /* ProviderTag.swift */; };
+		2BC97C0223060000C0F70000 /* ProviderTag.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC97C0023060000C0F70000 /* ProviderTag.swift */; };
+		2BC97C0323060000C0F70000 /* ProviderTag.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC97C0023060000C0F70000 /* ProviderTag.swift */; };
+		2BC97D0123060000C0F70000 /* ProviderListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC97D0023060000C0F70000 /* ProviderListView.swift */; };
+		2BC97D0223060000C0F70000 /* ProviderListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC97D0023060000C0F70000 /* ProviderListView.swift */; };
+		2BC97D0323060000C0F70000 /* ProviderListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC97D0023060000C0F70000 /* ProviderListView.swift */; };
+		2BC97E0123060000C0F70000 /* ProviderDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC97E0023060000C0F70000 /* ProviderDetailView.swift */; };
+		2BC97E0223060000C0F70000 /* ProviderDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC97E0023060000C0F70000 /* ProviderDetailView.swift */; };
+		2BC97E0323060000C0F70000 /* ProviderDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC97E0023060000C0F70000 /* ProviderDetailView.swift */; };
+		2BC97F0123060000C0F70000 /* ProviderSetupSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC97F0023060000C0F70000 /* ProviderSetupSheet.swift */; };
+		2BC97F0223060000C0F70000 /* ProviderSetupSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC97F0023060000C0F70000 /* ProviderSetupSheet.swift */; };
+		2BC97F0323060000C0F70000 /* ProviderSetupSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC97F0023060000C0F70000 /* ProviderSetupSheet.swift */; };
+		2BC9800123060000C0F70000 /* ElevenLabsTTSService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC9800023060000C0F70000 /* ElevenLabsTTSService.swift */; };
+		2BC9800223060000C0F70000 /* ElevenLabsTTSService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC9800023060000C0F70000 /* ElevenLabsTTSService.swift */; };
+		2BC9800323060000C0F70000 /* ElevenLabsTTSService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC9800023060000C0F70000 /* ElevenLabsTTSService.swift */; };
+		2BC9810123060000C0F70000 /* MiniMaxTTSService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC9810023060000C0F70000 /* MiniMaxTTSService.swift */; };
+		2BC9810223060000C0F70000 /* MiniMaxTTSService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC9810023060000C0F70000 /* MiniMaxTTSService.swift */; };
+		2BC9810323060000C0F70000 /* MiniMaxTTSService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC9810023060000C0F70000 /* MiniMaxTTSService.swift */; };
+		2BC9820123060000C0F70000 /* OnboardingConnectionTester.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC9820023060000C0F70000 /* OnboardingConnectionTester.swift */; };
+		2BC9830123060000C0F70000 /* ErrorTranslator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC9830023060000C0F70000 /* ErrorTranslator.swift */; };
+		3C8264EC37F947AFB7605FA4 /* HybridModeSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 425F9E17278B44CCA0D31C55 /* HybridModeSettings.swift */; };
+		40255C1F53FC426FA2D9B694 /* ProviderHealthTester.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0CFDD3A6BA7435BA94AC6E9 /* ProviderHealthTester.swift */; };
+		439BBBEA9A6B442AA1849C1D /* IFlytekRTASRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E040497FBCA43EE962295FE /* IFlytekRTASRService.swift */; };
+		63B1525EFB8A4AD5A24F9891 /* IFlytekHotwordCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDDD4F19B6074E8E9EF3DBF1 /* IFlytekHotwordCatalog.swift */; };
+		A1B2C3D4E5F60718293A4B5C /* GlossaryEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E8F9A0B1C2D3E4F5A6B7C8D /* GlossaryEntry.swift */; };
+		A5170C69429D43D3BCA33115 /* ProviderHealthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30A819DB766D48E18221D4B7 /* ProviderHealthView.swift */; };
+		B5A4C3D2E1F098765432109A /* GlossaryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F2E1D0C9B8A7654321FEDCB /* GlossaryStore.swift */; };
+		B6F2A8C147DE4B3A95C18F2E /* MeetingTranscriptStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4E7B91A28F345C6BE0D9871 /* MeetingTranscriptStore.swift */; };
+		C5A8D4F237B146E2A91C8F5E /* MeetingTranscriptView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8D4C2A981E3475DA9B0E167 /* MeetingTranscriptView.swift */; };
+		CE84E217A82C4CB7B9DAF93B /* ProviderHealthMetrics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C17E361540C416982E2975D /* ProviderHealthMetrics.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		2B1A9A7D2F9E440000B49300 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -21,12 +178,117 @@
 			remoteGlobalIDString = 2B1A9A6E2F9E43FF00B49300;
 			remoteInfo = Livetranslator;
 		};
+		2B5699302FC7BF0F00C000DC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2B1A9A672F9E43FF00B49300 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2B5699222FC7BF0E00C000DC;
+			remoteInfo = "LiveTranslator Watch App";
+		};
+		2B56993A2FC7BF0F00C000DC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2B1A9A672F9E43FF00B49300 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2B5699222FC7BF0E00C000DC;
+			remoteInfo = "LiveTranslator Watch App";
+		};
+		2B5699512FC7BEB000C000DC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2B1A9A672F9E43FF00B49300 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2B5699222FC7BF0E00C000DC;
+			remoteInfo = "LiveTranslator Watch App";
+		};
 /* End PBXContainerItemProxy section */
 
+/* Begin PBXCopyFilesBuildPhase section */
+		2B5699182FC7BEB000C000DC /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				2B5699502FC7BEB000C000DC /* LiveTranslator Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		0B783EE558654AC3884F3F96 /* IFlytekBackendSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IFlytekBackendSettings.swift; sourceTree = "<group>"; };
+		2B0E96002FBB2EC50049ACC2 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		2B0E96012FBB2EC50049ACC2 /* ProviderSetupGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProviderSetupGuide.swift; sourceTree = "<group>"; };
 		2B1A9A6F2F9E43FF00B49300 /* Livetranslator.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Livetranslator.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		2B1A9A7C2F9E440000B49300 /* LivetranslatorTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LivetranslatorTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		2B1A9A862F9E440000B49300 /* LivetranslatorUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LivetranslatorUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2B1A9A992F9E448B00B49300 /* AppError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppError.swift; sourceTree = "<group>"; };
+		2B1A9A9A2F9E448B00B49300 /* TranscriptModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptModel.swift; sourceTree = "<group>"; };
+		2B1A9A9B2F9E448C00B49300 /* NetworkMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkMonitor.swift; sourceTree = "<group>"; };
+		2B1A9A9C2F9E448B00B49300 /* AudioCaptureService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioCaptureService.swift; sourceTree = "<group>"; };
+		2B1A9A9D2F9E448B00B49300 /* AudioFormatConverter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioFormatConverter.swift; sourceTree = "<group>"; };
+		2B1A9A9E2F9E448B00B49300 /* OpenAIRealtimeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAIRealtimeService.swift; sourceTree = "<group>"; };
+		2B1A9AA02F9E448B00B49300 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		2B1A9AA12F9E448B00B49300 /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		2B1A9AA32F9E448B00B49300 /* TranslationViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationViewModel.swift; sourceTree = "<group>"; };
+		2B1A9AA52F9E448B00B49300 /* APIKeySetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIKeySetupView.swift; sourceTree = "<group>"; };
+		2B1A9AA62F9E448B00B49300 /* HoldToTalkButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HoldToTalkButton.swift; sourceTree = "<group>"; };
+		2B1A9AA72F9E448B00B49300 /* TranscriptCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptCardView.swift; sourceTree = "<group>"; };
+		2B1A9AA82F9E448B00B49300 /* TranslationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationView.swift; sourceTree = "<group>"; };
+		2B1A9AA92F9E448B00B49300 /* WaveformView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaveformView.swift; sourceTree = "<group>"; };
+		2B1A9AAB2F9E448B00B49300 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		2B1A9AAC2F9E448B00B49300 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		2B1A9AAD2F9E448B00B49300 /* LiveTranslatorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveTranslatorApp.swift; sourceTree = "<group>"; };
+		2B1A9AE32F9E448B00B49300 /* AppRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRootView.swift; sourceTree = "<group>"; };
+		2B1A9AE42F9E448B00B49300 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		2B1A9AEC2F9E448B00B49300 /* LiveStatusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveStatusView.swift; sourceTree = "<group>"; };
+		2B1A9AF62F9E448B00B49300 /* ConversationSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationSession.swift; sourceTree = "<group>"; };
+		2B1A9AF72F9E448B00B49300 /* TranscriptStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptStore.swift; sourceTree = "<group>"; };
+		2B1A9AF82F9E448B00B49300 /* SessionHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionHistoryView.swift; sourceTree = "<group>"; };
+		2B1A9AFF2F9E448B00B49300 /* MeetingSummary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingSummary.swift; sourceTree = "<group>"; };
+		2B1A9B002F9E448B00B49300 /* MeetingSummaryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingSummaryService.swift; sourceTree = "<group>"; };
+		2B1A9B012F9E448B00B49300 /* UsageRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageRecord.swift; sourceTree = "<group>"; };
+		2B1A9B022F9E448B00B49300 /* UsageStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageStore.swift; sourceTree = "<group>"; };
+		2B1A9B092F9E448B00B49300 /* SpeechOutputService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechOutputService.swift; sourceTree = "<group>"; };
+		2B1A9B0D2F9E448B00B49300 /* TranslationLanguage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationLanguage.swift; sourceTree = "<group>"; };
+		2B1A9B142F9E448B00B49300 /* Livetranslator/Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Livetranslator/Assets.xcassets; sourceTree = SOURCE_ROOT; };
+		2B1A9BC42FB9CADE00B49300 /* ProviderRegistry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProviderRegistry.swift; sourceTree = "<group>"; };
+		2B1A9BC52FB9CADE00B49300 /* SessionLifecycleCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionLifecycleCoordinator.swift; sourceTree = "<group>"; };
+		2B1A9BC62FB9CADE00B49300 /* TranscriptIngest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptIngest.swift; sourceTree = "<group>"; };
+		2B1A9BD02FB9CB1F00B49300 /* ActiveProviderViewState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveProviderViewState.swift; sourceTree = "<group>"; };
+		2B1A9BD42FB9DBE500B49300 /* LanguageDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LanguageDetector.swift; sourceTree = "<group>"; };
+		2B4D4BDF2FC3CA1E0088E1EC /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		2B5699232FC7BF0E00C000DC /* LiveTranslator Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "LiveTranslator Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		2B56992F2FC7BF0F00C000DC /* LiveTranslator Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "LiveTranslator Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		2B5699392FC7BF0F00C000DC /* LiveTranslator Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "LiveTranslator Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		2B5699502FC7C23300C000DC /* WatchStateSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = WatchStateSnapshot.swift; path = Shared/WatchStateSnapshot.swift; sourceTree = "<group>"; };
+		2B5699532FC7C31C00C000DC /* WatchSyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchSyncService.swift; sourceTree = "<group>"; };
+		2BC97A0023060000C0F70000 /* OpenAITranscribeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAITranscribeService.swift; sourceTree = "<group>"; };
+		2BC97B0023060000C0F70000 /* QwenRealtimeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QwenRealtimeService.swift; sourceTree = "<group>"; };
+		2BC97C0023060000C0F70000 /* ProviderTag.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProviderTag.swift; sourceTree = "<group>"; };
+		2BC97D0023060000C0F70000 /* ProviderListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProviderListView.swift; sourceTree = "<group>"; };
+		2BC97E0023060000C0F70000 /* ProviderDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProviderDetailView.swift; sourceTree = "<group>"; };
+		2BC97F0023060000C0F70000 /* ProviderSetupSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProviderSetupSheet.swift; sourceTree = "<group>"; };
+		2BC9800023060000C0F70000 /* ElevenLabsTTSService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ElevenLabsTTSService.swift; sourceTree = "<group>"; };
+		2BC9810023060000C0F70000 /* MiniMaxTTSService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiniMaxTTSService.swift; sourceTree = "<group>"; };
+		2BC9820023060000C0F70000 /* OnboardingConnectionTester.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingConnectionTester.swift; sourceTree = "<group>"; };
+		2BC9830023060000C0F70000 /* ErrorTranslator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorTranslator.swift; sourceTree = "<group>"; };
+		30A819DB766D48E18221D4B7 /* ProviderHealthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProviderHealthView.swift; sourceTree = "<group>"; };
+		3F2E1D0C9B8A7654321FEDCB /* GlossaryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlossaryStore.swift; sourceTree = "<group>"; };
+		425F9E17278B44CCA0D31C55 /* HybridModeSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HybridModeSettings.swift; sourceTree = "<group>"; };
+		4E040497FBCA43EE962295FE /* IFlytekRTASRService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IFlytekRTASRService.swift; sourceTree = "<group>"; };
+		7E8F9A0B1C2D3E4F5A6B7C8D /* GlossaryEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlossaryEntry.swift; sourceTree = "<group>"; };
+		8C17E361540C416982E2975D /* ProviderHealthMetrics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProviderHealthMetrics.swift; sourceTree = "<group>"; };
+		9F8E7D6C5B4A39281706F5E4 /* GlossaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlossaryView.swift; sourceTree = "<group>"; };
+		C13AB4889F0E41FE8CD1388B /* PipelinePreset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PipelinePreset.swift; sourceTree = "<group>"; };
+		D4E7B91A28F345C6BE0D9871 /* MeetingTranscriptStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingTranscriptStore.swift; sourceTree = "<group>"; };
+		DDDD4F19B6074E8E9EF3DBF1 /* IFlytekHotwordCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IFlytekHotwordCatalog.swift; sourceTree = "<group>"; };
+		E0CFDD3A6BA7435BA94AC6E9 /* ProviderHealthTester.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProviderHealthTester.swift; sourceTree = "<group>"; };
+		F8D4C2A981E3475DA9B0E167 /* MeetingTranscriptView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingTranscriptView.swift; sourceTree = "<group>"; };
+		8E1D4F62A93B475DBE07F234 /* UserEnabledProvidersStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserEnabledProvidersStore.swift; sourceTree = "<group>"; };
+		B2D8E4C5A6B7898012345678 /* SentenceSplitter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SentenceSplitter.swift; sourceTree = "<group>"; };
+		F0B1C2D3E4F5060100000091 /* LatencyTracer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LatencyTracer.swift; sourceTree = "<group>"; };
+		F0B1C2D3E4F5060100000092 /* MainThreadStallDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainThreadStallDetector.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -43,6 +305,36 @@
 		2B1A9A892F9E440000B49300 /* LivetranslatorUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = LivetranslatorUITests;
+			sourceTree = "<group>";
+		};
+		2B5698F52FC7BEAF00C000DC /* LiveTranslator Watch App Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "LiveTranslator Watch App Watch App";
+			sourceTree = "<group>";
+		};
+		2B5699032FC7BEB000C000DC /* LiveTranslator Watch App Watch AppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "LiveTranslator Watch App Watch AppTests";
+			sourceTree = "<group>";
+		};
+		2B56990D2FC7BEB000C000DC /* LiveTranslator Watch App Watch AppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "LiveTranslator Watch App Watch AppUITests";
+			sourceTree = "<group>";
+		};
+		2B5699242FC7BF0E00C000DC /* LiveTranslator Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "LiveTranslator Watch App";
+			sourceTree = "<group>";
+		};
+		2B5699322FC7BF0F00C000DC /* LiveTranslator Watch AppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "LiveTranslator Watch AppTests";
+			sourceTree = "<group>";
+		};
+		2B56993C2FC7BF0F00C000DC /* LiveTranslator Watch AppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "LiveTranslator Watch AppUITests";
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -69,16 +361,46 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		2B5699202FC7BF0E00C000DC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B56992C2FC7BF0F00C000DC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B5699362FC7BF0F00C000DC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		2B1A9A662F9E43FF00B49300 = {
 			isa = PBXGroup;
 			children = (
+				2B5699502FC7C23300C000DC /* WatchStateSnapshot.swift */,
 				2B1A9A712F9E43FF00B49300 /* Livetranslator */,
 				2B1A9A7F2F9E440000B49300 /* LivetranslatorTests */,
 				2B1A9A892F9E440000B49300 /* LivetranslatorUITests */,
+				2B5698F52FC7BEAF00C000DC /* LiveTranslator Watch App Watch App */,
+				2B5699032FC7BEB000C000DC /* LiveTranslator Watch App Watch AppTests */,
+				2B56990D2FC7BEB000C000DC /* LiveTranslator Watch App Watch AppUITests */,
+				2B5699242FC7BF0E00C000DC /* LiveTranslator Watch App */,
+				2B5699322FC7BF0F00C000DC /* LiveTranslator Watch AppTests */,
+				2B56993C2FC7BF0F00C000DC /* LiveTranslator Watch AppUITests */,
 				2B1A9A702F9E43FF00B49300 /* Products */,
+				2B1A9AAE2F9E448B00B49300 /* LiveTranslator 2 */,
+				2B1A9B142F9E448B00B49300 /* Livetranslator/Assets.xcassets */,
 			);
 			sourceTree = "<group>";
 		};
@@ -88,8 +410,123 @@
 				2B1A9A6F2F9E43FF00B49300 /* Livetranslator.app */,
 				2B1A9A7C2F9E440000B49300 /* LivetranslatorTests.xctest */,
 				2B1A9A862F9E440000B49300 /* LivetranslatorUITests.xctest */,
+				2B5699232FC7BF0E00C000DC /* LiveTranslator Watch App.app */,
+				2B56992F2FC7BF0F00C000DC /* LiveTranslator Watch AppTests.xctest */,
+				2B5699392FC7BF0F00C000DC /* LiveTranslator Watch AppUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		2B1A9A9B2F9E448B00B49300 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				2B1A9BD02FB9CB1F00B49300 /* ActiveProviderViewState.swift */,
+				2B1A9A992F9E448B00B49300 /* AppError.swift */,
+				2B1A9AF62F9E448B00B49300 /* ConversationSession.swift */,
+				2B1A9AFF2F9E448B00B49300 /* MeetingSummary.swift */,
+				D4E7B91A28F345C6BE0D9871 /* MeetingTranscriptStore.swift */,
+				7E8F9A0B1C2D3E4F5A6B7C8D /* GlossaryEntry.swift */,
+				2BC97C0023060000C0F70000 /* ProviderTag.swift */,
+				2B1A9A9A2F9E448B00B49300 /* TranscriptModel.swift */,
+				2B1A9B0D2F9E448B00B49300 /* TranslationLanguage.swift */,
+				2B1A9B012F9E448B00B49300 /* UsageRecord.swift */,
+				C13AB4889F0E41FE8CD1388B /* PipelinePreset.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		2B1A9A9F2F9E448B00B49300 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				2B5699532FC7C31C00C000DC /* WatchSyncService.swift */,
+				2BC9820023060000C0F70000 /* OnboardingConnectionTester.swift */,
+				2BC9830023060000C0F70000 /* ErrorTranslator.swift */,
+				2B1A9BD42FB9DBE500B49300 /* LanguageDetector.swift */,
+				2B1A9BC42FB9CADE00B49300 /* ProviderRegistry.swift */,
+				2B1A9BC52FB9CADE00B49300 /* SessionLifecycleCoordinator.swift */,
+				2B1A9BC62FB9CADE00B49300 /* TranscriptIngest.swift */,
+				2B1A9A9C2F9E448B00B49300 /* AudioCaptureService.swift */,
+				2B1A9A9D2F9E448B00B49300 /* AudioFormatConverter.swift */,
+				2B1A9A9B2F9E448C00B49300 /* NetworkMonitor.swift */,
+				2B1A9A9E2F9E448B00B49300 /* OpenAIRealtimeService.swift */,
+				2BC97A0023060000C0F70000 /* OpenAITranscribeService.swift */,
+				2BC97B0023060000C0F70000 /* QwenRealtimeService.swift */,
+				2BC9800023060000C0F70000 /* ElevenLabsTTSService.swift */,
+				2BC9810023060000C0F70000 /* MiniMaxTTSService.swift */,
+				2B1A9AF72F9E448B00B49300 /* TranscriptStore.swift */,
+				2B1A9B002F9E448B00B49300 /* MeetingSummaryService.swift */,
+				2B1A9B022F9E448B00B49300 /* UsageStore.swift */,
+				2B1A9B092F9E448B00B49300 /* SpeechOutputService.swift */,
+				DDDD4F19B6074E8E9EF3DBF1 /* IFlytekHotwordCatalog.swift */,
+				425F9E17278B44CCA0D31C55 /* HybridModeSettings.swift */,
+				E0CFDD3A6BA7435BA94AC6E9 /* ProviderHealthTester.swift */,
+				8C17E361540C416982E2975D /* ProviderHealthMetrics.swift */,
+				4E040497FBCA43EE962295FE /* IFlytekRTASRService.swift */,
+				0B783EE558654AC3884F3F96 /* IFlytekBackendSettings.swift */,
+				3F2E1D0C9B8A7654321FEDCB /* GlossaryStore.swift */,
+				8E1D4F62A93B475DBE07F234 /* UserEnabledProvidersStore.swift */,
+				F0B1C2D3E4F5060100000091 /* LatencyTracer.swift */,
+				F0B1C2D3E4F5060100000092 /* MainThreadStallDetector.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		2B1A9AA22F9E448B00B49300 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				2B1A9AA02F9E448B00B49300 /* Constants.swift */,
+				2B1A9AA12F9E448B00B49300 /* KeychainHelper.swift */,
+				B2D8E4C5A6B7898012345678 /* SentenceSplitter.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		2B1A9AA42F9E448B00B49300 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				2B1A9AA32F9E448B00B49300 /* TranslationViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		2B1A9AAA2F9E448B00B49300 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				2B0E96002FBB2EC50049ACC2 /* OnboardingView.swift */,
+				2B0E96012FBB2EC50049ACC2 /* ProviderSetupGuide.swift */,
+				2BC97D0023060000C0F70000 /* ProviderListView.swift */,
+				2BC97E0023060000C0F70000 /* ProviderDetailView.swift */,
+				2BC97F0023060000C0F70000 /* ProviderSetupSheet.swift */,
+				2B1A9AA52F9E448B00B49300 /* APIKeySetupView.swift */,
+				2B1A9AE32F9E448B00B49300 /* AppRootView.swift */,
+				2B1A9AA62F9E448B00B49300 /* HoldToTalkButton.swift */,
+				2B1A9AEC2F9E448B00B49300 /* LiveStatusView.swift */,
+				2B1A9AE42F9E448B00B49300 /* SettingsView.swift */,
+				2B1A9AF82F9E448B00B49300 /* SessionHistoryView.swift */,
+				2B1A9AA72F9E448B00B49300 /* TranscriptCardView.swift */,
+				2B1A9AA82F9E448B00B49300 /* TranslationView.swift */,
+				2B1A9AA92F9E448B00B49300 /* WaveformView.swift */,
+				30A819DB766D48E18221D4B7 /* ProviderHealthView.swift */,
+				F8D4C2A981E3475DA9B0E167 /* MeetingTranscriptView.swift */,
+				9F8E7D6C5B4A39281706F5E4 /* GlossaryView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		2B1A9AAE2F9E448B00B49300 /* LiveTranslator 2 */ = {
+			isa = PBXGroup;
+			children = (
+				2B4D4BDF2FC3CA1E0088E1EC /* PrivacyInfo.xcprivacy */,
+				2B1A9A9B2F9E448B00B49300 /* Models */,
+				2B1A9A9F2F9E448B00B49300 /* Services */,
+				2B1A9AA22F9E448B00B49300 /* Utilities */,
+				2B1A9AA42F9E448B00B49300 /* ViewModels */,
+				2B1A9AAA2F9E448B00B49300 /* Views */,
+				2B1A9AAB2F9E448B00B49300 /* ContentView.swift */,
+				2B1A9AAC2F9E448B00B49300 /* Info.plist */,
+				2B1A9AAD2F9E448B00B49300 /* LiveTranslatorApp.swift */,
+			);
+			path = "LiveTranslator 2";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -102,13 +539,12 @@
 				2B1A9A6B2F9E43FF00B49300 /* Sources */,
 				2B1A9A6C2F9E43FF00B49300 /* Frameworks */,
 				2B1A9A6D2F9E43FF00B49300 /* Resources */,
+				2B5699182FC7BEB000C000DC /* Embed Watch Content */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				2B1A9A712F9E43FF00B49300 /* Livetranslator */,
+				2B5699522FC7BEB000C000DC /* PBXTargetDependency */,
 			);
 			name = Livetranslator;
 			packageProductDependencies = (
@@ -163,6 +599,74 @@
 			productReference = 2B1A9A862F9E440000B49300 /* LivetranslatorUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		2B5699222FC7BF0E00C000DC /* LiveTranslator Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2B5699412FC7BF0F00C000DC /* Build configuration list for PBXNativeTarget "LiveTranslator Watch App" */;
+			buildPhases = (
+				2B56991F2FC7BF0E00C000DC /* Sources */,
+				2B5699202FC7BF0E00C000DC /* Frameworks */,
+				2B5699212FC7BF0E00C000DC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				2B5699242FC7BF0E00C000DC /* LiveTranslator Watch App */,
+			);
+			name = "LiveTranslator Watch App";
+			packageProductDependencies = (
+			);
+			productName = "LiveTranslator Watch App";
+			productReference = 2B5699232FC7BF0E00C000DC /* LiveTranslator Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		2B56992E2FC7BF0F00C000DC /* LiveTranslator Watch AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2B5699442FC7BF0F00C000DC /* Build configuration list for PBXNativeTarget "LiveTranslator Watch AppTests" */;
+			buildPhases = (
+				2B56992B2FC7BF0F00C000DC /* Sources */,
+				2B56992C2FC7BF0F00C000DC /* Frameworks */,
+				2B56992D2FC7BF0F00C000DC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2B5699312FC7BF0F00C000DC /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				2B5699322FC7BF0F00C000DC /* LiveTranslator Watch AppTests */,
+			);
+			name = "LiveTranslator Watch AppTests";
+			packageProductDependencies = (
+			);
+			productName = "LiveTranslator Watch AppTests";
+			productReference = 2B56992F2FC7BF0F00C000DC /* LiveTranslator Watch AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		2B5699382FC7BF0F00C000DC /* LiveTranslator Watch AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2B5699472FC7BF0F00C000DC /* Build configuration list for PBXNativeTarget "LiveTranslator Watch AppUITests" */;
+			buildPhases = (
+				2B5699352FC7BF0F00C000DC /* Sources */,
+				2B5699362FC7BF0F00C000DC /* Frameworks */,
+				2B5699372FC7BF0F00C000DC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2B56993B2FC7BF0F00C000DC /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				2B56993C2FC7BF0F00C000DC /* LiveTranslator Watch AppUITests */,
+			);
+			name = "LiveTranslator Watch AppUITests";
+			packageProductDependencies = (
+			);
+			productName = "LiveTranslator Watch AppUITests";
+			productReference = 2B5699392FC7BF0F00C000DC /* LiveTranslator Watch AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -184,6 +688,17 @@
 						CreatedOnToolsVersion = 26.1.1;
 						TestTargetID = 2B1A9A6E2F9E43FF00B49300;
 					};
+					2B5699222FC7BF0E00C000DC = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+					2B56992E2FC7BF0F00C000DC = {
+						CreatedOnToolsVersion = 26.1.1;
+						TestTargetID = 2B5699222FC7BF0E00C000DC;
+					};
+					2B5699382FC7BF0F00C000DC = {
+						CreatedOnToolsVersion = 26.1.1;
+						TestTargetID = 2B5699222FC7BF0E00C000DC;
+					};
 				};
 			};
 			buildConfigurationList = 2B1A9A6A2F9E43FF00B49300 /* Build configuration list for PBXProject "Livetranslator" */;
@@ -203,6 +718,9 @@
 				2B1A9A6E2F9E43FF00B49300 /* Livetranslator */,
 				2B1A9A7B2F9E440000B49300 /* LivetranslatorTests */,
 				2B1A9A852F9E440000B49300 /* LivetranslatorUITests */,
+				2B5699222FC7BF0E00C000DC /* LiveTranslator Watch App */,
+				2B56992E2FC7BF0F00C000DC /* LiveTranslator Watch AppTests */,
+				2B5699382FC7BF0F00C000DC /* LiveTranslator Watch AppUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -212,6 +730,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2B4D4BE22FC3CA1E0088E1EC /* PrivacyInfo.xcprivacy in Resources */,
+				2B1A9B112F9E448B00B49300 /* Livetranslator/Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -229,6 +749,27 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		2B5699212FC7BF0E00C000DC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B56992D2FC7BF0F00C000DC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B5699372FC7BF0F00C000DC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -236,6 +777,70 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2B1A9ACF2F9E448B00B49300 /* APIKeySetupView.swift in Sources */,
+				2B1A9AD02F9E448B00B49300 /* TranslationViewModel.swift in Sources */,
+				2B1A9AD12F9E448B00B49300 /* TranscriptCardView.swift in Sources */,
+				2B1A9AD22F9E448B00B49300 /* LiveTranslatorApp.swift in Sources */,
+				2B1A9AD32F9E448B00B49300 /* AppError.swift in Sources */,
+				2B1A9AD42F9E448B00B49300 /* HoldToTalkButton.swift in Sources */,
+				2B1A9AD52F9E448B00B49300 /* AudioFormatConverter.swift in Sources */,
+				2B1A9AD62F9E448B00B49300 /* TranscriptModel.swift in Sources */,
+				2B1A9AD72F9E448B00B49300 /* Constants.swift in Sources */,
+				2B1A9AD82F9E448B00B49300 /* OpenAIRealtimeService.swift in Sources */,
+				2B0E96042FBB2EC50049ACC2 /* OnboardingView.swift in Sources */,
+				2B0E96052FBB2EC50049ACC2 /* ProviderSetupGuide.swift in Sources */,
+				2B1A9AD92F9E448B00B49300 /* ContentView.swift in Sources */,
+				2B1A9BCA2FB9CADE00B49300 /* ProviderRegistry.swift in Sources */,
+				2B1A9BCB2FB9CADE00B49300 /* SessionLifecycleCoordinator.swift in Sources */,
+				2B1A9BCC2FB9CADE00B49300 /* TranscriptIngest.swift in Sources */,
+				2B1A9ADA2F9E448B00B49300 /* TranslationView.swift in Sources */,
+				2B1A9ADB2F9E448B00B49300 /* AudioCaptureService.swift in Sources */,
+				2B1A9ADC2F9E448B00B49300 /* WaveformView.swift in Sources */,
+				2B1A9ADD2F9E448B00B49300 /* KeychainHelper.swift in Sources */,
+				2B1A9ADF2F9E448B00B49300 /* NetworkMonitor.swift in Sources */,
+				2B1A9AE72F9E448B00B49300 /* AppRootView.swift in Sources */,
+				2B5699542FC7C31C00C000DC /* WatchSyncService.swift in Sources */,
+				2BC9820123060000C0F70000 /* OnboardingConnectionTester.swift in Sources */,
+				2BC9830123060000C0F70000 /* ErrorTranslator.swift in Sources */,
+				2B1A9AE82F9E448B00B49300 /* SettingsView.swift in Sources */,
+				2B1A9AEB2F9E448B00B49300 /* LiveStatusView.swift in Sources */,
+				2B1A9AF32F9E448B00B49300 /* ConversationSession.swift in Sources */,
+				2B1A9AF42F9E448B00B49300 /* TranscriptStore.swift in Sources */,
+				2B1A9AF52F9E448B00B49300 /* SessionHistoryView.swift in Sources */,
+				2B1A9AFD2F9E448B00B49300 /* MeetingSummary.swift in Sources */,
+				2B1A9AFE2F9E448B00B49300 /* MeetingSummaryService.swift in Sources */,
+				2B1A9BD32FB9CB1F00B49300 /* ActiveProviderViewState.swift in Sources */,
+				2B1A9B072F9E448B00B49300 /* UsageRecord.swift in Sources */,
+				2B5699522FC7C23300C000DC /* WatchStateSnapshot.swift in Sources */,
+				2B1A9B082F9E448B00B49300 /* UsageStore.swift in Sources */,
+				2B1A9BD62FB9DBE600B49300 /* LanguageDetector.swift in Sources */,
+				2BC97A0123060000C0F70000 /* OpenAITranscribeService.swift in Sources */,
+				2BC97B0123060000C0F70000 /* QwenRealtimeService.swift in Sources */,
+				2BC97C0123060000C0F70000 /* ProviderTag.swift in Sources */,
+				2BC97D0123060000C0F70000 /* ProviderListView.swift in Sources */,
+				2BC97E0123060000C0F70000 /* ProviderDetailView.swift in Sources */,
+				2BC97F0123060000C0F70000 /* ProviderSetupSheet.swift in Sources */,
+				2BC9800123060000C0F70000 /* ElevenLabsTTSService.swift in Sources */,
+				2BC9810123060000C0F70000 /* MiniMaxTTSService.swift in Sources */,
+				2B1A9B0C2F9E448B00B49300 /* SpeechOutputService.swift in Sources */,
+				2B1A9B102F9E448B00B49300 /* TranslationLanguage.swift in Sources */,
+				63B1525EFB8A4AD5A24F9891 /* IFlytekHotwordCatalog.swift in Sources */,
+				3C8264EC37F947AFB7605FA4 /* HybridModeSettings.swift in Sources */,
+				40255C1F53FC426FA2D9B694 /* ProviderHealthTester.swift in Sources */,
+				CE84E217A82C4CB7B9DAF93B /* ProviderHealthMetrics.swift in Sources */,
+				A5170C69429D43D3BCA33115 /* ProviderHealthView.swift in Sources */,
+				25B7BE8EEB224CAEA0AA60F8 /* PipelinePreset.swift in Sources */,
+				439BBBEA9A6B442AA1849C1D /* IFlytekRTASRService.swift in Sources */,
+				2959392AC3CC43C2836EC7FD /* IFlytekBackendSettings.swift in Sources */,
+				B6F2A8C147DE4B3A95C18F2E /* MeetingTranscriptStore.swift in Sources */,
+				C5A8D4F237B146E2A91C8F5E /* MeetingTranscriptView.swift in Sources */,
+				A1B2C3D4E5F60718293A4B5C /* GlossaryEntry.swift in Sources */,
+				B5A4C3D2E1F098765432109A /* GlossaryStore.swift in Sources */,
+				2A3B4C5D6E7F8901A2B3C4D5 /* GlossaryView.swift in Sources */,
+				F4A3B72C19D845E1A7B0123E /* UserEnabledProvidersStore.swift in Sources */,
+				A1B7C3D4E5F6789012345678 /* SentenceSplitter.swift in Sources */,
+				E9A1B2C3D4E5F60100000091 /* LatencyTracer.swift in Sources */,
+				E9A1B2C3D4E5F60100000092 /* MainThreadStallDetector.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -243,10 +848,118 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2B1A9AB02F9E448B00B49300 /* APIKeySetupView.swift in Sources */,
+				2B1A9AB12F9E448B00B49300 /* TranslationViewModel.swift in Sources */,
+				2B1A9AB22F9E448B00B49300 /* TranscriptCardView.swift in Sources */,
+				2B1A9AB32F9E448B00B49300 /* LiveTranslatorApp.swift in Sources */,
+				2B1A9AB42F9E448B00B49300 /* AppError.swift in Sources */,
+				2B1A9AB52F9E448B00B49300 /* HoldToTalkButton.swift in Sources */,
+				2B1A9AB62F9E448B00B49300 /* AudioFormatConverter.swift in Sources */,
+				2B1A9BD22FB9CB1F00B49300 /* ActiveProviderViewState.swift in Sources */,
+				2B1A9AB72F9E448B00B49300 /* TranscriptModel.swift in Sources */,
+				2B1A9AB82F9E448B00B49300 /* Constants.swift in Sources */,
+				2B1A9AB92F9E448B00B49300 /* OpenAIRealtimeService.swift in Sources */,
+				2B1A9ABA2F9E448B00B49300 /* ContentView.swift in Sources */,
+				2B1A9BCD2FB9CADE00B49300 /* ProviderRegistry.swift in Sources */,
+				2B1A9BCE2FB9CADE00B49300 /* SessionLifecycleCoordinator.swift in Sources */,
+				2B1A9BCF2FB9CADE00B49300 /* TranscriptIngest.swift in Sources */,
+				2B1A9ABB2F9E448B00B49300 /* TranslationView.swift in Sources */,
+				2B1A9ABC2F9E448B00B49300 /* AudioCaptureService.swift in Sources */,
+				2B1A9ABD2F9E448B00B49300 /* WaveformView.swift in Sources */,
+				2B1A9BD72FB9DBE600B49300 /* LanguageDetector.swift in Sources */,
+				2BC97A0223060000C0F70000 /* OpenAITranscribeService.swift in Sources */,
+				2BC97B0223060000C0F70000 /* QwenRealtimeService.swift in Sources */,
+				2BC97C0223060000C0F70000 /* ProviderTag.swift in Sources */,
+				2BC97D0223060000C0F70000 /* ProviderListView.swift in Sources */,
+				2BC97E0223060000C0F70000 /* ProviderDetailView.swift in Sources */,
+				2BC97F0223060000C0F70000 /* ProviderSetupSheet.swift in Sources */,
+				2BC9800223060000C0F70000 /* ElevenLabsTTSService.swift in Sources */,
+				2BC9810223060000C0F70000 /* MiniMaxTTSService.swift in Sources */,
+				2B1A9ABE2F9E448B00B49300 /* KeychainHelper.swift in Sources */,
+				2B1A9ABF2F9E448B00B49300 /* NetworkMonitor.swift in Sources */,
+				2B1A9AE02F9E448B00B49300 /* AppRootView.swift in Sources */,
+				2B1A9AE12F9E448B00B49300 /* SettingsView.swift in Sources */,
+				2B1A9AE92F9E448B00B49300 /* LiveStatusView.swift in Sources */,
+				2B1A9AED2F9E448B00B49300 /* ConversationSession.swift in Sources */,
+				2B1A9AEE2F9E448B00B49300 /* TranscriptStore.swift in Sources */,
+				2B1A9AEF2F9E448B00B49300 /* SessionHistoryView.swift in Sources */,
+				2B1A9AF92F9E448B00B49300 /* MeetingSummary.swift in Sources */,
+				2B1A9AFA2F9E448B00B49300 /* MeetingSummaryService.swift in Sources */,
+				2B0E96062FBB2EC50049ACC2 /* OnboardingView.swift in Sources */,
+				2B0E96072FBB2EC50049ACC2 /* ProviderSetupGuide.swift in Sources */,
+				2B1A9B032F9E448B00B49300 /* UsageRecord.swift in Sources */,
+				2B1A9B042F9E448B00B49300 /* UsageStore.swift in Sources */,
+				2B1A9B0A2F9E448B00B49300 /* SpeechOutputService.swift in Sources */,
+				2B1A9B0E2F9E448B00B49300 /* TranslationLanguage.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		2B1A9A822F9E440000B49300 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2B1A9AC02F9E448B00B49300 /* APIKeySetupView.swift in Sources */,
+				2B1A9AC12F9E448B00B49300 /* TranslationViewModel.swift in Sources */,
+				2B1A9AC22F9E448B00B49300 /* TranscriptCardView.swift in Sources */,
+				2B1A9AC32F9E448B00B49300 /* LiveTranslatorApp.swift in Sources */,
+				2B1A9AC42F9E448B00B49300 /* AppError.swift in Sources */,
+				2B1A9AC52F9E448B00B49300 /* HoldToTalkButton.swift in Sources */,
+				2B1A9AC62F9E448B00B49300 /* AudioFormatConverter.swift in Sources */,
+				2B1A9AC72F9E448B00B49300 /* TranscriptModel.swift in Sources */,
+				2B1A9AC82F9E448B00B49300 /* Constants.swift in Sources */,
+				2B1A9AC92F9E448B00B49300 /* OpenAIRealtimeService.swift in Sources */,
+				2B1A9ACA2F9E448B00B49300 /* ContentView.swift in Sources */,
+				2B1A9ACB2F9E448B00B49300 /* TranslationView.swift in Sources */,
+				2B0E96022FBB2EC50049ACC2 /* OnboardingView.swift in Sources */,
+				2B0E96032FBB2EC50049ACC2 /* ProviderSetupGuide.swift in Sources */,
+				2B1A9ACC2F9E448B00B49300 /* AudioCaptureService.swift in Sources */,
+				2B1A9BD12FB9CB1F00B49300 /* ActiveProviderViewState.swift in Sources */,
+				2B1A9ACD2F9E448B00B49300 /* WaveformView.swift in Sources */,
+				2B1A9BD52FB9DBE600B49300 /* LanguageDetector.swift in Sources */,
+				2BC97A0323060000C0F70000 /* OpenAITranscribeService.swift in Sources */,
+				2BC97B0323060000C0F70000 /* QwenRealtimeService.swift in Sources */,
+				2BC97C0323060000C0F70000 /* ProviderTag.swift in Sources */,
+				2BC97D0323060000C0F70000 /* ProviderListView.swift in Sources */,
+				2BC97E0323060000C0F70000 /* ProviderDetailView.swift in Sources */,
+				2BC97F0323060000C0F70000 /* ProviderSetupSheet.swift in Sources */,
+				2BC9800323060000C0F70000 /* ElevenLabsTTSService.swift in Sources */,
+				2BC9810323060000C0F70000 /* MiniMaxTTSService.swift in Sources */,
+				2B1A9ACE2F9E448B00B49300 /* KeychainHelper.swift in Sources */,
+				2B1A9ADE2F9E448B00B49300 /* NetworkMonitor.swift in Sources */,
+				2B1A9AE52F9E448B00B49300 /* AppRootView.swift in Sources */,
+				2B1A9AE62F9E448B00B49300 /* SettingsView.swift in Sources */,
+				2B1A9AEA2F9E448B00B49300 /* LiveStatusView.swift in Sources */,
+				2B1A9AF02F9E448B00B49300 /* ConversationSession.swift in Sources */,
+				2B1A9AF12F9E448B00B49300 /* TranscriptStore.swift in Sources */,
+				2B1A9AF22F9E448B00B49300 /* SessionHistoryView.swift in Sources */,
+				2B1A9AFB2F9E448B00B49300 /* MeetingSummary.swift in Sources */,
+				2B1A9AFC2F9E448B00B49300 /* MeetingSummaryService.swift in Sources */,
+				2B1A9B052F9E448B00B49300 /* UsageRecord.swift in Sources */,
+				2B1A9B062F9E448B00B49300 /* UsageStore.swift in Sources */,
+				2B1A9B0B2F9E448B00B49300 /* SpeechOutputService.swift in Sources */,
+				2B1A9B0F2F9E448B00B49300 /* TranslationLanguage.swift in Sources */,
+				2B1A9BC72FB9CADE00B49300 /* ProviderRegistry.swift in Sources */,
+				2B1A9BC82FB9CADE00B49300 /* SessionLifecycleCoordinator.swift in Sources */,
+				2B1A9BC92FB9CADE00B49300 /* TranscriptIngest.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B56991F2FC7BF0E00C000DC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2B5699512FC7C23300C000DC /* WatchStateSnapshot.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B56992B2FC7BF0F00C000DC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B5699352FC7BF0F00C000DC /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -265,6 +978,21 @@
 			isa = PBXTargetDependency;
 			target = 2B1A9A6E2F9E43FF00B49300 /* Livetranslator */;
 			targetProxy = 2B1A9A872F9E440000B49300 /* PBXContainerItemProxy */;
+		};
+		2B5699312FC7BF0F00C000DC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2B5699222FC7BF0E00C000DC /* LiveTranslator Watch App */;
+			targetProxy = 2B5699302FC7BF0F00C000DC /* PBXContainerItemProxy */;
+		};
+		2B56993B2FC7BF0F00C000DC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2B5699222FC7BF0E00C000DC /* LiveTranslator Watch App */;
+			targetProxy = 2B56993A2FC7BF0F00C000DC /* PBXContainerItemProxy */;
+		};
+		2B5699522FC7BEB000C000DC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2B5699222FC7BF0E00C000DC /* LiveTranslator Watch App */;
+			targetProxy = 2B5699512FC7BEB000C000DC /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -393,39 +1121,42 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = R68833AU53;
-				ENABLE_APP_SANDBOX = YES;
-				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Livetranslator/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = SpeechKey;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "SpeechKey requires microphone access for realtime speech translation and transcription.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				INFOPLIST_KEY_UIBackgroundModes = audio;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleDefault;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 26.1;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.vaitl.Livetranslator;
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.vaitl.speechkey;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				REGISTER_APP_GROUPS = YES;
-				SDKROOT = auto;
+				SDKROOT = iphoneos;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
-				XROS_DEPLOYMENT_TARGET = 26.1;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
@@ -437,39 +1168,42 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = R68833AU53;
-				ENABLE_APP_SANDBOX = YES;
-				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Livetranslator/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = SpeechKey;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "SpeechKey requires microphone access for realtime speech translation and transcription.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				INFOPLIST_KEY_UIBackgroundModes = audio;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleDefault;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 26.1;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.vaitl.Livetranslator;
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.vaitl.speechkey;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				REGISTER_APP_GROUPS = YES;
-				SDKROOT = auto;
+				SDKROOT = iphoneos;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
-				XROS_DEPLOYMENT_TARGET = 26.1;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
@@ -481,21 +1215,19 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = R68833AU53;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
-				MACOSX_DEPLOYMENT_TARGET = 26.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.vaitl.LivetranslatorTests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vaitl.SpeechKeyTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = auto;
+				SDKROOT = iphoneos;
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Livetranslator.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Livetranslator";
-				XROS_DEPLOYMENT_TARGET = 26.1;
 			};
 			name = Debug;
 		};
@@ -507,21 +1239,19 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = R68833AU53;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
-				MACOSX_DEPLOYMENT_TARGET = 26.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.vaitl.LivetranslatorTests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vaitl.SpeechKeyTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = auto;
+				SDKROOT = iphoneos;
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Livetranslator.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Livetranslator";
-				XROS_DEPLOYMENT_TARGET = 26.1;
 			};
 			name = Release;
 		};
@@ -532,21 +1262,19 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = R68833AU53;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
-				MACOSX_DEPLOYMENT_TARGET = 26.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.vaitl.LivetranslatorUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vaitl.SpeechKeyUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = auto;
+				SDKROOT = iphoneos;
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = Livetranslator;
-				XROS_DEPLOYMENT_TARGET = 26.1;
 			};
 			name = Debug;
 		};
@@ -557,21 +1285,180 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = R68833AU53;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
-				MACOSX_DEPLOYMENT_TARGET = 26.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.vaitl.LivetranslatorUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vaitl.SpeechKeyUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = auto;
+				SDKROOT = iphoneos;
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = Livetranslator;
-				XROS_DEPLOYMENT_TARGET = 26.1;
+			};
+			name = Release;
+		};
+		2B5699422FC7BF0F00C000DC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R68833AU53;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = SpeechKey;
+				INFOPLIST_KEY_WKApplication = YES;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = ai.vaitl.speechkey;
+				INFOPLIST_KEY_WKWatchOnly = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.3;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.vaitl.speechkey.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		2B5699432FC7BF0F00C000DC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R68833AU53;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = SpeechKey;
+				INFOPLIST_KEY_WKApplication = YES;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = ai.vaitl.speechkey;
+				INFOPLIST_KEY_WKWatchOnly = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.3;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.vaitl.speechkey.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		2B5699452FC7BF0F00C000DC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R68833AU53;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.vaitl.LiveTranslator-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LiveTranslator Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LiveTranslator Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		2B5699462FC7BF0F00C000DC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R68833AU53;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.vaitl.LiveTranslator-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LiveTranslator Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LiveTranslator Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		2B5699482FC7BF0F00C000DC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R68833AU53;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.vaitl.LiveTranslator-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "LiveTranslator Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		2B5699492FC7BF0F00C000DC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R68833AU53;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.vaitl.LiveTranslator-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "LiveTranslator Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
 			};
 			name = Release;
 		};
@@ -610,6 +1497,33 @@
 			buildConfigurations = (
 				2B1A9A972F9E440000B49300 /* Debug */,
 				2B1A9A982F9E440000B49300 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2B5699412FC7BF0F00C000DC /* Build configuration list for PBXNativeTarget "LiveTranslator Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2B5699422FC7BF0F00C000DC /* Debug */,
+				2B5699432FC7BF0F00C000DC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2B5699442FC7BF0F00C000DC /* Build configuration list for PBXNativeTarget "LiveTranslator Watch AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2B5699452FC7BF0F00C000DC /* Debug */,
+				2B5699462FC7BF0F00C000DC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2B5699472FC7BF0F00C000DC /* Build configuration list for PBXNativeTarget "LiveTranslator Watch AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2B5699482FC7BF0F00C000DC /* Debug */,
+				2B5699492FC7BF0F00C000DC /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

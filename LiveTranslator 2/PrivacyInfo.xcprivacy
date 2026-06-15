@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!--
+        SpeechKey privacy manifest.
+
+        Apple requires this file for every new App Store submission as
+        of May 2024. It declares:
+          1. Whether the app tracks the user across apps/websites
+             (NSPrivacyTracking, NSPrivacyTrackingDomains)
+          2. Whether the app collects any data linked to user identity
+             (NSPrivacyCollectedDataTypes)
+          3. Which "Required Reason APIs" the app calls and why
+             (NSPrivacyAccessedAPITypes)
+
+        SpeechKey is a BYOK (Bring Your Own API Key) translator. All
+        translation happens via direct connections from the user's
+        device to their chosen provider (OpenAI / Groq / iFLYTEK).
+        We operate no servers, collect no analytics, and store no
+        user data outside of the device's local Keychain + filesystem.
+    -->
+
+    <!-- ──────────────────────────────────────────────────────────── -->
+    <!-- Tracking                                                     -->
+    <!-- ──────────────────────────────────────────────────────────── -->
+    <key>NSPrivacyTracking</key>
+    <false/>
+    <key>NSPrivacyTrackingDomains</key>
+    <array/>
+
+    <!-- ──────────────────────────────────────────────────────────── -->
+    <!-- Data collection — none.                                      -->
+    <!--                                                              -->
+    <!-- The app sends user audio + transcripts to the user's chosen  -->
+    <!-- provider for the sole purpose of translating their speech,   -->
+    <!-- on their direct instruction (tap Start). That data is NOT    -->
+    <!-- collected BY this app — it transits through the device to a -->
+    <!-- third-party API that the user provisioned. We do not store  -->
+    <!-- copies on any server we operate.                             -->
+    <!-- ──────────────────────────────────────────────────────────── -->
+    <key>NSPrivacyCollectedDataTypes</key>
+    <array/>
+
+    <!-- ──────────────────────────────────────────────────────────── -->
+    <!-- Required Reason API declarations                             -->
+    <!-- ──────────────────────────────────────────────────────────── -->
+    <key>NSPrivacyAccessedAPITypes</key>
+    <array>
+        <!--
+            UserDefaults — used for non-sensitive app preferences:
+            active provider, voice selection, audio latency mode,
+            font size, "onboarding dismissed" flag. No user-identifying
+            content stored here.
+        -->
+        <dict>
+            <key>NSPrivacyAccessedAPIType</key>
+            <string>NSPrivacyAccessedAPICategoryUserDefaults</string>
+            <key>NSPrivacyAccessedAPITypeReasons</key>
+            <array>
+                <string>CA92.1</string>
+            </array>
+        </dict>
+    </array>
+</dict>
+</plist>

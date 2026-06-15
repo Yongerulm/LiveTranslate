@@ -1,0 +1,38 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="170" y1="104" x2="854" y2="920" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0AF0FF"/>
+      <stop offset="0.42" stop-color="#3B7BFF"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="bubble" x1="274" y1="238" x2="752" y2="769" gradientUnits="userSpaceOnUse">
+      <stop stop-color="white" stop-opacity="0.98"/>
+      <stop offset="1" stop-color="white" stop-opacity="0.68"/>
+    </linearGradient>
+    <filter id="softShadow" x="134" y="142" width="756" height="756" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="44" stdDeviation="44" flood-color="#07111F" flood-opacity="0.42"/>
+    </filter>
+    <filter id="glow" x="126" y="113" width="772" height="772" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="34"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" rx="226" fill="#07111F"/>
+  <rect width="1024" height="1024" rx="226" fill="url(#bg)"/>
+  <circle cx="246" cy="188" r="172" fill="white" fill-opacity="0.16"/>
+  <circle cx="832" cy="824" r="262" fill="#0AF0FF" fill-opacity="0.16"/>
+
+  <path d="M276 314C276 259.876 319.876 216 374 216H650C704.124 216 748 259.876 748 314V497C748 551.124 704.124 595 650 595H539L405 729C387.992 746.008 359 733.962 359 709.91V594.845C312.311 587.641 276 547.358 276 497V314Z" fill="#06101D" opacity="0.22" filter="url(#glow)"/>
+
+  <g filter="url(#softShadow)">
+    <path d="M256 314C256 259.876 299.876 216 354 216H670C724.124 216 768 259.876 768 314V497C768 551.124 724.124 595 670 595H545.971L408.982 726.101C391.677 742.664 363 730.396 363 706.439V592.826C302.704 587.908 256 537.488 256 476.992V314Z" fill="url(#bubble)"/>
+  </g>
+
+  <path d="M359 418C359 382.654 387.654 354 423 354C458.346 354 487 382.654 487 418V463C487 498.346 458.346 527 423 527C387.654 527 359 498.346 359 463V418Z" fill="#113B8F"/>
+  <path d="M537 369H671" stroke="#113B8F" stroke-width="45" stroke-linecap="round"/>
+  <path d="M537 461H626" stroke="#113B8F" stroke-width="45" stroke-linecap="round"/>
+  <path d="M333 654C444.333 601.333 586.333 601.333 697 654" stroke="white" stroke-opacity="0.88" stroke-width="42" stroke-linecap="round"/>
+  <path d="M425 323V354" stroke="#113B8F" stroke-width="38" stroke-linecap="round"/>
+  <path d="M423 527V566" stroke="#113B8F" stroke-width="38" stroke-linecap="round"/>
+  <path d="M513 289C536.5 314.5 550.5 347.5 550.5 383.5C550.5 419.5 536.5 453.5 513 479" stroke="#113B8F" stroke-width="32" stroke-linecap="round"/>
+</svg>
